@@ -72,7 +72,7 @@ app.post("/api/chat", async (req, res) => {
     console.error("Chat error:", err);
     res.status(500).json({
       error:
-        "The agent hit an error talking to monday.com or Claude. " +
+        "The agent hit an error talking to monday.com or OpenAI. " +
         String(err.message || err),
     });
   }
